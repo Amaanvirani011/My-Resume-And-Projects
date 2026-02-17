@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Projects</title>
+  <link rel="stylesheet" href="forecast1.css">
+</head>
+<body>
+  <div class="background-banner"></div>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <h1 class="logo2">My Projects</h1>
+    <button class="back-btn" onclick="changePage('forecast1.html')">⬅ Back</button>
+  </div>
+
+  <h2 class="section-title">Web Apps</h2>
+
+  <!-- Projects Grid -->
+  <div class="project-grid">
+    <div class="project-card">
+      <img src="images/project1.png" alt="Project Thumbnail">
+      <h3>Task Manager App</h3>
+      <p>A task management web app with deadlines and reminders.</p>
+      <button onclick="openCode()">View Code</button> <!-- change GitHub link in JS -->
+      <button onclick="openDemo()">Live Demo</button> <!-- change Demo link in JS -->
+    </div>
+
+    <div class="project-card">
+      <img src="images/project2.png" alt="Project Thumbnail">
+      <h3>Portfolio Website</h3>
+      <p>A personal portfolio site with animations and smooth UI.</p>
+      <button onclick="openCode()">View Code</button> <!-- change GitHub link in JS -->
+      <button onclick="openDemo()">Live Demo</button> <!-- change Demo link in JS -->
+    </div>
+
+    <div class="project-card">
+      <img src="images/project3.png" alt="Project Thumbnail">
+      <h3>Cloud Storage App</h3>
+      <p>Secure cloud storage with authentication and file sharing.</p>
+      <button onclick="openCode()">View Code</button> <!-- change GitHub link in JS -->
+      <button onclick="openDemo()">Live Demo</button> <!-- change Demo link in JS -->
+    </div>
+  </div>
+
+  <script src="forecast1.js"></script>
+</body>
+</html>

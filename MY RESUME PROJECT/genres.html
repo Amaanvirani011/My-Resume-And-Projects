@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Netflix Clone - Genres</title>
+  <link rel="stylesheet" href="forecast1.css">
+</head>
+<body class="page-transition">
+
+  <header class="navbar fade-in">
+    <div class="logo">NETFLIX</div>
+    <nav>
+      <a href="#" onclick="goToPage('homemain1.html')">Home</a>
+      <a href="#" onclick="goToPage('genres.html')" class="active">Genres</a>
+      <a href="#" onclick="myListClicked()">My List</a>
+      <a href="#" onclick="backToProfile()">Switch Profile</a>
+    </nav>
+  </header>
+
+  <section class="genres fade-in">
+    <h2>Browse by Genres</h2>
+    <div class="genre-list">
+      <div class="genre-card" onclick="genreClicked('Action')">Action</div>
+      <div class="genre-card" onclick="genreClicked('Drama')">Drama</div>
+      <div class="genre-card" onclick="genreClicked('Comedy')">Comedy</div>
+      <div class="genre-card" onclick="genreClicked('Horror')">Horror</div>
+      <div class="genre-card" onclick="genreClicked('Romance')">Romance</div>
+      <div class="genre-card" onclick="genreClicked('Sci-Fi')">Sci-Fi</div>
+    </div>
+  </section>
+
+  <script src="forecast1.js"></script>
+</body>
+</html>
